@@ -1,0 +1,276 @@
+/* style.css - Feuille de style externe */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  color: #1e293b;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HEADER */
+header {
+  background: #0f2a44;
+  color: white;
+  padding: 1rem 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+.logo span {
+  color: #f4b836;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+nav a {
+  color: #e0e7ff;
+  text-decoration: none;
+  font-weight: 500;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+}
+nav a:hover, nav a.active {
+  color: white;
+  border-bottom-color: #f4b836;
+}
+
+/* HERO ACCUEIL */
+.hero {
+  background: linear-gradient(135deg, #0f2a44, #1e4a6f);
+  color: white;
+  text-align: center;
+  padding: 4rem 2rem;
+}
+.hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+}
+.hero p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto 2rem;
+}
+.btn {
+  background: #f4b836;
+  color: #0f2a44;
+  padding: 0.8rem 2rem;
+  border-radius: 40px;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+}
+.btn:hover {
+  background: transparent;
+  border: 2px solid #f4b836;
+  color: #f4b836;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 3rem 5%;
+}
+.card {
+  background: white;
+  border-radius: 20px;
+  width: 300px;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.card h3 {
+  margin: 1rem 1rem 0.5rem;
+  color: #0f2a44;
+}
+.card p {
+  margin: 0 1rem 1.5rem;
+  color: #475569;
+}
+.btn-small {
+  background: #0f2a44;
+  color: white;
+  padding: 0.5rem 1.5rem;
+  border-radius: 30px;
+  text-decoration: none;
+  display: inline-block;
+  margin: 0 1rem 1.5rem;
+}
+.btn-small:hover {
+  background: #f4b836;
+  color: #0f2a44;
+}
+
+/* EN-TÊTE PAGES */
+.page-header {
+  background: #1e4a6f;
+  color: white;
+  padding: 2.5rem 5%;
+  text-align: center;
+}
+.page-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* CONTENEUR PRINCIPAL */
+.container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 2rem 5%;
+  background: white;
+  border-radius: 24px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+/* PROFILS CÉLÉBRITÉS */
+.profile {
+  display: flex;
+  gap: 2.5rem;
+  margin: 2.5rem 0;
+  padding-bottom: 2.5rem;
+  border-bottom: 2px solid #e2e8f0;
+}
+.profile:last-child {
+  border-bottom: none;
+}
+.profile-img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #f4b836;
+}
+.profile-content h2 {
+  color: #0f2a44;
+  font-size: 2rem;
+}
+.profile-content h3 {
+  color: #f4b836;
+  font-weight: 400;
+  margin-bottom: 1rem;
+}
+.badge {
+  background: #0f2a44;
+  color: #f4b836;
+  padding: 0.3rem 1rem;
+  border-radius: 30px;
+  display: inline-block;
+  margin: 0.25rem;
+  font-size: 0.9rem;
+}
+
+/* TABLEAUX */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 2rem 0;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+th {
+  background: #0f2a44;
+  color: white;
+  padding: 12px;
+}
+td {
+  padding: 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* COMPÉTITIONS */
+.competition-block {
+  background: #f8fafc;
+  border-radius: 20px;
+  padding: 2rem;
+  margin: 2rem 0;
+  border-left: 8px solid #f4b836;
+}
+.stats {
+  display: flex;
+  gap: 2rem;
+  margin: 1.5rem 0;
+  flex-wrap: wrap;
+}
+.stat-item {
+  background: white;
+  padding: 1rem 2rem;
+  border-radius: 16px;
+  min-width: 150px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.stat-item strong {
+  display: block;
+  font-size: 2rem;
+  color: #0f2a44;
+}
+
+/* VIDÉO */
+.video-container {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  margin: 2rem 0;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.video-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* FOOTER */
+footer {
+  background: #0f2a44;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 2rem;
+  margin-top: 2rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  nav ul {
+    gap: 1rem;
+  }
+  .profile {
+    flex-direction: column;
+    text-align: center;
+  }
+  .profile-img {
+    margin: 0 auto;
+  }
+}
